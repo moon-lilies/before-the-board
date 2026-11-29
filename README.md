@@ -4,7 +4,7 @@ A 2D roguelike wave-survival game for one to four players, built in Unity. You p
 
 ![Gameplay screenshot](screenshot-gameplay.png)
 
-*[Context line, e.g. "Built for [course name] in [semester]."]* Developed by a four-person team: Ben, Will, Harry, and me (see [My role](#my-role)). The original team repository is at *[link to Will's repository]*.
+Final project for an introductory game design and development course using C# and Unity, completed while studying abroad. Developed by a four-person team (see [My role](#my-role)).
 
 <table>
   <tr>
@@ -59,7 +59,7 @@ Online play uses Unity Gaming Services. The project settings are linked to the o
 
 ## My role
 
-I brainstormed the concept and overall design of the game, led the creative direction, and designed the sprites for the players and enemies. On the code side, I built the enemy movement patterns, the bullet tracking, collision handling, and death logic, and I helped fix bugs across the project. Two other students handled the server-side networking and the level and wave systems, and also contributed to design decisions. The final student contributed artwork and offered input on visual direction.
+I brainstormed the concept and overall design of the game, led the creative direction, and designed the sprites for the players and enemies. On the code side, I built the enemy movement patterns, the bullet tracking, collision handling, and death logic, and I helped fix bugs across the project. Ben and Will handled the server-side networking and the level and wave systems, and also contributed to design decisions. Harry contributed mostly artwork.
 
 ## Design documents
 
