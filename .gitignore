@@ -1,13 +1,27 @@
+# Unity generated
 [Ll]ibrary/
 [Tt]emp/
 [Oo]bj/
 [Bb]uild/
 [Bb]uilds/
 [Ll]ogs/
+[Uu]ser[Ss]ettings/
 MemoryCaptures/
+Recordings/
+
+# Unity auto-saved scene recovery files
+[Aa]ssets/_Recovery/
+[Aa]ssets/_Recovery.meta
+
+# IDE and generated project files
+.vs/
+.vscode/
+.idea/
 *.csproj
 *.unityproj
 *.sln
+*.slnx
+*.suo
 *.user
 *.pidb
 *.booproj
@@ -16,5 +30,14 @@ MemoryCaptures/
 *.mdb
 *.opendb
 *.VC.db
-*.DS_Store
+
+# Builds and crash output
 *.apk
+*.aab
+*.unitypackage
+*.app
+crashlytics-build.properties
+
+# OS files
+.DS_Store
+Thumbs.db
